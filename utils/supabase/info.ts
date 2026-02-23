@@ -1,0 +1,2 @@
+export const projectId = "alsimogsgnizajsedrcs";
+export const publicAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFsc2ltb2dzZ25pemFqc2VkcmNzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzE0NDkxNDAsImV4cCI6MjA4NzAyNTE0MH0.yHhMQpl-sEb-6ipM6jvTMlo4yXyUSzUOkY-1xYrVziQ";

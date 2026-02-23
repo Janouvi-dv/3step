@@ -1,0 +1,44 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Task {
+  id            String   @id @default(cuid())
+  title         String
+  subtitle      String?
+  time          String?
+  duration      String?
+  color         String?
+  priority      String?
+  isPersonal    Boolean  @default(false)
+  completed     Boolean  @default(false)
+  whyItMatters  String?
+  steps         String?
+  scheduledDate String?
+  provider      String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model Project {
+  id            String   @id @default(cuid())
+  description   String
+  deadline      String?
+  timeAvailable String?
+  energy        String?
+  mode          String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model ChatMessage {
+  id        String   @id @default(cuid())
+  role      String
+  content   String
+  createdAt DateTime @default(now())
+}
